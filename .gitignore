@@ -1,0 +1,8 @@
+.idea/
+shaders/
+lib/
+include/
+*.hlsl
+*.cso
+*.txt
+main.cpp
